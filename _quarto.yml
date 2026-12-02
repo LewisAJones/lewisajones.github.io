@@ -4,15 +4,15 @@ project:
 website:
   title: "Lewis A. Jones"
   site-url: https://www.lewisajones.com
-  description: "Personal website"
-  image: "gallery/Arolla.jpg"
+  description: "Lewis A. Jones is a palaeobiologist at the Natural History Museum, London, studying the deep-time history of corals, reefs and marine biodiversity hotspots, and developing open-source software for palaeobiology."
+  image: "images/profile.jpeg"
   favicon: "icons/coral.png"
   search: false
+  open-graph: true
+  twitter-card: true
   navbar:
     pinned: true
     title: "Lewis A. Jones"
-    logo-alt: "Dr Lewis A. Jones"
-    background: transparent
     right:
       - text: "About"
         href: index.qmd
@@ -21,69 +21,63 @@ website:
       - text: "Projects"
         menu:
           - text: "EDiTH (UKRI185)"
-            icon: "graph-up"
             href: projects/edith/index.qmd
           - text: "Palaeoverse (AH/Z000114/1)"
-            icon: "code-square"
             href: projects/palaeoverse/index.qmd
       - text: "Software"
-        menu:
-          - text: "palaeoverse"
-            icon: "gear-fill"
-            href: software/index.qmd#palaeoverse
-          - text: "rphylopic"
-            icon: "bug-fill"
-            href: software/index.qmd#rphylopic
-          - text: "rmacrostrat"
-            icon: "hammer"
-            href: software/index.qmd#rmacrostrat
-          - text: "sepkoski"
-            icon: "graph-up"
-            href: software/index.qmd#sepkoski
+        href: software/index.qmd
       - text: "Publications"
         href: publications/index.qmd
       - text: "CV"
         href: experience/index.qmd
-      - text: "{{< iconify fa6-brands:github >}}"
+      - icon: github
         href: "https://github.com/LewisAJones"
-      - text: "{{< iconify clarity:email-solid >}}"
-        href: "mailto:lewis.jones@ucl.ac.uk"
+        aria-label: "GitHub"
       - text: "{{< iconify fa6-brands:google-scholar >}}"
         href: "https://scholar.google.com/citations?user=X0AvsOkAAAAJ&hl"
-      - text: "{{< iconify akar-icons:linkedin-box-fill >}}"
-        href: "https://www.linkedin.com/in/lewisajones/"
-      - text: "{{< iconify akar-icons:instagram-fill >}}"
-        href: "https://www.instagram.com/lewisajones/"
-      - text: "{{< iconify fa6-brands:bluesky >}}"
-        href: "https://bsky.app/profile/lewisajones.bsky.social"
+        aria-label: "Google Scholar"
+      - icon: envelope-fill
+        href: "mailto:LewisA.Jones@outlook.com"
+        aria-label: "Email"
   page-footer:
-    background: "#1A213A"
     left: |
-      © Copyright 2026, Lewis A. Jones
+      © <span class="copy-year">2026</span> Lewis A. Jones · [Gallery](/gallery/index.qmd)
     center: |
       [![](/images/palaeoverse.png){fig-alt="Palaeoverse" height=25px}](https://palaeoverse.org)
     right:
-      - text: "{{< iconify fa6-brands:github >}}"
+      - icon: github
         href: "https://github.com/LewisAJones"
-      - text: "{{< iconify clarity:email-solid >}}"
-        href: "mailto:lewis.jones@ucl.ac.uk"
+        aria-label: "GitHub"
+      - icon: envelope-fill
+        href: "mailto:LewisA.Jones@outlook.com"
+        aria-label: "Email"
       - text: "{{< iconify fa6-brands:google-scholar >}}"
         href: "https://scholar.google.com/citations?user=X0AvsOkAAAAJ&hl"
-      - text: "{{< iconify akar-icons:linkedin-box-fill >}}"
+        aria-label: "Google Scholar"
+      - icon: linkedin
         href: "https://www.linkedin.com/in/lewisajones/"
-      - text: "{{< iconify akar-icons:instagram-fill >}}"
+        aria-label: "LinkedIn"
+      - icon: instagram
         href: "https://www.instagram.com/lewisajones/"
-      - text: "{{< iconify fa6-brands:bluesky >}}"
+        aria-label: "Instagram"
+      - icon: bluesky
         href: "https://bsky.app/profile/lewisajones.bsky.social"
+        aria-label: "Bluesky"
+
 format:
   html:
-    page-layout: full
     theme:
-      - theme.scss
       - brand
-    css: styles.css
-    toc: true
+      - theme.scss
+    toc: false
     smooth-scroll: true
     link-external-newwindow: true
+    include-after-body:
+      text: |
+        <script>
+          document.querySelectorAll('.copy-year').forEach(function (el) {
+            el.textContent = new Date().getFullYear();
+          });
+        </script>
 
 editor: source

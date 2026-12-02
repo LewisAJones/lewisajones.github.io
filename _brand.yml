@@ -1,11 +1,8 @@
 meta:
   name: Lewis A. Jones
-  link: https://lewisajones.com
-  
-logo: 
-  images:
-    logo-image: img/logo.png
-  
+  link: https://www.lewisajones.com
+
+# Palette and fonts live here; layout and component styling live in theme.scss.
 color:
   palette:
     light-blue: "#2F6E79"
@@ -13,7 +10,6 @@ color:
     dark-blue: "#1A213A"
     light-green: "#56B367"
     dark-green: "#0D725A"
-    purple: "#4b2e83"
     light-grey: "#EBEBEB"
     mid-grey: "#C6C5C4"
     dark-grey: "#212129"
@@ -21,11 +17,27 @@ color:
     white: "#FFFFFF"
   background: white
   foreground: dark-grey
-  primary: dark-blue
+  primary: light-blue
   secondary: dark-green
 
 typography:
+  fonts:
+    - family: Ubuntu
+      source: google
+      weight: [300, 400, 500, 700]
+      style: [normal, italic]
+    - family: Ubuntu Mono
+      source: google
+      weight: [400, 700]
+  base:
+    family: Ubuntu
+    line-height: 1.6
+  headings:
+    family: Ubuntu
+    weight: 700
+    color: dark-grey
+  monospace:
+    family: Ubuntu Mono
   link:
     color: light-blue
-    weight: 400
-    decoration: underline
+    weight: 500
