@@ -1,105 +1,60 @@
 ---
+title: Software
 pagetitle: Software
-editor: source
+description: Open-source R packages for palaeobiology, developed with the Palaeoverse team. All are freely available from CRAN.
 toc: false
 ---
 
-## [palaeoverse](http://palaeoverse.palaeoverse.org)
+```{=html}
+<div class="pkg" id="palaeoverse">
+  <a href="https://palaeoverse.palaeoverse.org"><img class="hex" src="images/logo-palaeoverse.png" alt="palaeoverse hex logo"></a>
+  <div>
+    <h2><a href="https://palaeoverse.palaeoverse.org">palaeoverse</a></h2>
+    <div class="badges">
+      <a href="https://doi.org/10.1111/2041-210X.14099"><img alt="DOI 10.1111/2041-210X.14099" src="https://img.shields.io/badge/DOI-10.1111%2F2041--210X.14099-2F6E79?style=flat-square&labelColor=1A213A"></a>
+      <a href="https://CRAN.R-project.org/package=palaeoverse"><img alt="CRAN version" src="https://img.shields.io/cran/v/palaeoverse?style=flat-square&label=CRAN&labelColor=1A213A&color=0D725A"></a>
+      <a href="https://CRAN.R-project.org/package=palaeoverse"><img alt="Total CRAN downloads" src="https://cranlogs.r-pkg.org/badges/grand-total/palaeoverse?color=2F6E79"></a>
+    </div>
+    <p>A community-driven toolkit to support the preparation and exploration of palaeobiological data. <code>palaeoverse</code> has three core principles: (1) streamline data preparation and exploration; (2) enhance code readability; and (3) improve reproducibility of results.</p>
+  </div>
+</div>
 
-<a href="https://doi.org/10.1111/2041-210X.14099">
-  <img src="https://img.shields.io/badge/DOI-10.1111%2F2041--210X.14099-blue" alt="DOI">
-</a>
-<a href="https://CRAN.R-project.org/package=palaeoverse"><img src="https://www.r-pkg.org/badges/version/palaeoverse"></a>
-<a href="https://cran.r-project.org/package=palaeoverse"><img src="https://cranlogs.r-pkg.org/badges/grand-total/palaeoverse"></a>
+<div class="pkg" id="rphylopic">
+  <a href="https://rphylopic.palaeoverse.org"><img class="hex" src="images/logo-rphylopic.png" alt="rphylopic hex logo"></a>
+  <div>
+    <h2><a href="https://rphylopic.palaeoverse.org">rphylopic</a></h2>
+    <div class="badges">
+      <a href="https://doi.org/10.1111/2041-210X.14221"><img alt="DOI 10.1111/2041-210X.14221" src="https://img.shields.io/badge/DOI-10.1111%2F2041--210X.14221-2F6E79?style=flat-square&labelColor=1A213A"></a>
+      <a href="https://CRAN.R-project.org/package=rphylopic"><img alt="CRAN version" src="https://img.shields.io/cran/v/rphylopic?style=flat-square&label=CRAN&labelColor=1A213A&color=0D725A"></a>
+      <a href="https://CRAN.R-project.org/package=rphylopic"><img alt="Total CRAN downloads" src="https://cranlogs.r-pkg.org/badges/grand-total/rphylopic?color=2F6E79"></a>
+    </div>
+    <p>Add silhouettes of organisms from <a href="https://www.phylopic.org">PhyloPic</a> to plots made in base R and ggplot2. Developed and maintained with <a href="https://williamgearty.com">William Gearty</a>.</p>
+  </div>
+</div>
 
-::: {.grid}
+<div class="pkg" id="rmacrostrat">
+  <a href="https://rmacrostrat.palaeoverse.org"><img class="hex" src="images/logo-rmacrostrat.png" alt="rmacrostrat hex logo"></a>
+  <div>
+    <h2><a href="https://rmacrostrat.palaeoverse.org">rmacrostrat</a></h2>
+    <div class="badges">
+      <a href="https://doi.org/10.1130/GES02815.1"><img alt="DOI 10.1130/GES02815.1" src="https://img.shields.io/badge/DOI-10.1130%2FGES02815.1-2F6E79?style=flat-square&labelColor=1A213A"></a>
+      <a href="https://CRAN.R-project.org/package=rmacrostrat"><img alt="CRAN version" src="https://img.shields.io/cran/v/rmacrostrat?style=flat-square&label=CRAN&labelColor=1A213A&color=0D725A"></a>
+      <a href="https://CRAN.R-project.org/package=rmacrostrat"><img alt="Total CRAN downloads" src="https://cranlogs.r-pkg.org/badges/grand-total/rmacrostrat?color=2F6E79"></a>
+    </div>
+    <p>An interface to the <a href="https://macrostrat.org">Macrostrat</a> database, for retrieving geological, palaeontological, and economic data directly into R.</p>
+  </div>
+</div>
 
-::: {.g-col-2}
-
-![](images/logo-palaeoverse.png){width=100%}
-
-
-:::
-
-::: {.g-col-10}
-
-The `palaeoverse` R package is a community-driven toolkit to support the preparation and exploration of palaeobiological data. The package provides a suite of auxiliary functions, is open-source, and freely available from <span style="color: #ed4d7e"><a href="https://cran.r-project.org/web/packages/palaeoverse/index.html" style="text-decoration: none;">CRAN</a></span>. `palaeoverse` has three core principles: (1) streamline data preparation and exploration; (2) enhance code readability; and (3) improve reproducibility of results.
-
-:::
-
-:::
-
-## [rphylopic](http://rphylopic.palaeoverse.org)
-
-<a href="https://doi.org/10.1111/2041-210X.14221">
-  <img src="https://img.shields.io/badge/DOI-10.1111%2F2041--210X.14221-blue" alt="DOI">
-</a>
-<a href="https://CRAN.R-project.org/package=rphylopic"><img src="https://www.r-pkg.org/badges/version/rphylopic"></a>
-<a href="https://CRAN.R-project.org/package=rphylopic"><img src="https://cranlogs.r-pkg.org/badges/grand-total/rphylopic"></a>
-
-::: {.grid}
-
-::: {.g-col-2}
-
-![](images/logo-rphylopic.png){width=100%}
-
-
-:::
-
-::: {.g-col-10}
-
-The `rphylopic` R package allows users to add silhouettes of organisms from <span style="color: #ed4d7e"><a href="http://phylopic.org/" target="_blank" style="text-decoration: none;">PhyloPic</a></span> to plots generated in base R and ggplot2.
-The package is currently developed and maintained by myself and <span style="color: #ed4d7e"><a href="https://williamgearty.com" target="_blank" style="text-decoration: none;">William Gearty</a></a></span>
-from the <span style="color: #ed4d7e"><a href="https://palaeoverse.org/" target="_blank" style="text-decoration: none;">Palaeoverse</a></span> team. The package is open-source, and freely available from <span style="color: #ed4d7e"><a href="https://cran.r-project.org/web/packages/rphylopic/index.html" style="text-decoration: none;">CRAN</a></span>.
-
-:::
-
-:::
-
-## [rmacrostrat](http://rmacrostrat.palaeoverse.org)  
-
-<a href="https://doi.org/10.1130/GES02815.1">
-  <img src="https://img.shields.io/badge/DOI-10.1130%2FGES02815.1-blue" alt="DOI">
-</a>
-<a href="https://CRAN.R-project.org/package=rmacrostrat"><img src="https://www.r-pkg.org/badges/version/rmacrostrat"></a>
-<a href="https://cran.r-project.org/package=rmacrostrat"><img src="https://cranlogs.r-pkg.org/badges/grand-total/rmacrostrat"></a>
-
-::: {.grid}
-
-::: {.g-col-2}
-
-![](images/logo-rmacrostrat.png){width=100%}
-
-
-:::
-
-::: {.g-col-10}
-
-The `rmacrostrat` R package allows users to interfaces with the [Macrostrat](https://macrostrat.org){target="_blank"} database to access and retrieve a variety of geological, palaeontological, and economic data directly to the R environment. The package provides straightforward functionality for accessing and retrieving a variety of geological, palaeontological, and economic data hosted by Macrostrat. The package is open-source, and freely available from <span style="color: #ed4d7e"><a href="https://cran.r-project.org/web/packages/rmacrostrat/index.html" style="text-decoration: none;">CRAN</a></span>.
-
-:::
-
-:::
-
-## [sepkoski](http://sepkoski.palaeoverse.org)
-
-<a href="https://zenodo.org/badge/latestdoi/564230284"><img src="https://zenodo.org/badge/564230284.svg"></a>
-<a href="https://CRAN.R-project.org/package=sepkoski"><img src="https://www.r-pkg.org/badges/version/sepkoski"></a>
-<a href="https://cran.r-project.org/package=sepkoski"><img src="https://cranlogs.r-pkg.org/badges/grand-total/sepkoski"></a>
-
-::: {.grid}
-
-::: {.g-col-2}
-
-![](images/logo-sepkoski.png){width=100%}
-
-
-:::
-
-::: {.g-col-10}
-
-The `sepkoski` R package is a light and easy solution to access Sepkoski's fossil marine animal genera compendium (2002). The package provides access to the raw dataset, a dataset with intervals standardised to the International Geological Time Scale, and plotting functionality for reproducing Sepkoski's Phanerozoic curve. The package is open-source, and freely available from <span style="color: #ed4d7e"><a href="https://cran.r-project.org/web/packages/sepkoski/index.html" style="text-decoration: none;">CRAN</a></span>.
-
-:::
-
-:::
+<div class="pkg" id="sepkoski">
+  <a href="https://sepkoski.palaeoverse.org"><img class="hex" src="images/logo-sepkoski.png" alt="sepkoski hex logo"></a>
+  <div>
+    <h2><a href="https://sepkoski.palaeoverse.org">sepkoski</a></h2>
+    <div class="badges">
+      <a href="https://zenodo.org/badge/latestdoi/564230284"><img alt="Zenodo DOI" src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.7342194-2F6E79?style=flat-square&labelColor=1A213A"></a>
+      <a href="https://CRAN.R-project.org/package=sepkoski"><img alt="CRAN version" src="https://img.shields.io/cran/v/sepkoski?style=flat-square&label=CRAN&labelColor=1A213A&color=0D725A"></a>
+      <a href="https://CRAN.R-project.org/package=sepkoski"><img alt="Total CRAN downloads" src="https://cranlogs.r-pkg.org/badges/grand-total/sepkoski?color=2F6E79"></a>
+    </div>
+    <p>A light and easy way to access Sepkoski's compendium of fossil marine animal genera (2002). Provides the raw dataset, a version with intervals standardised to the International Geological Time Scale, and functions for reproducing Sepkoski's Phanerozoic diversity curve.</p>
+  </div>
+</div>
+```

@@ -1,33 +1,33 @@
 ---
+title: Gallery
 pagetitle: Gallery
-editor: source
+description: A few photographs from fieldwork, travel and home.
 toc: false
+lightbox: true
 ---
 
-![White Sands, USA](White_Sands.jpg){width="100%"} White Sands, USA
+::: {.gallery .column-page}
 
-![Wolf Creek, USA.](Overpass.jpg){width="100%"} Wolf Creek, USA.
+![White Sands, USA](White_Sands.jpg){fig-alt="Gypsum dunes at White Sands, USA"}
 
-![Arolla, Switzerland.](Arolla.jpg){width="100%"} Arolla, Switzerland.
+![Wolf Creek, USA](Overpass.jpg){fig-alt="Overpass at Wolf Creek, USA"}
 
-![Allgau](Allgau.jpg){width="100%"} Allgäu, Germany.
+![Arolla, Switzerland](Arolla.jpg){fig-alt="Mountains at Arolla, Switzerland"}
 
-![Richmond Park, UK.](Deer.jpg){width="100%"} Richmond Park, UK.
+![Allgäu, Germany](Allgau.jpg){fig-alt="Landscape in the Allgäu, Germany"}
 
-::: grid
-::: g-col-6
-![Hull, UK.](Portrait1.jpg) Hull, UK.
+![Richmond Park, UK](Deer.jpg){fig-alt="Deer in Richmond Park, UK"}
+
+![Hull, UK](Portrait1.jpg){fig-alt="Portrait taken in Hull, UK"}
+
+![Hull, UK](Disturbia.jpg){fig-alt="Night photograph in Hull, UK"}
+
+![Hull, UK](Steel_Wool.jpg){fig-alt="Steel wool light painting in Hull, UK"}
+
+![Street food market, Harbin, China](China_2.jpg){fig-alt="Street food market in Harbin, China"}
+
+![Shenyang, China](China_1.jpg){fig-alt="Street scene in Shenyang, China"}
+
+![Harbin, China](China_3.jpg){fig-alt="Street scene in Harbin, China"}
+
 :::
-
-::: g-col-6
-![Hull, UK.](Disturbia.jpg) Hull, UK.
-:::
-:::
-
-![Hull, UK.](Steel_Wool.jpg){width="100%"} Hull, UK.
-
-![Street food market, Harbin, China.](China_2.jpg){width="100%"} Street food market, Harbin, China.
-
-![Shenyang, China.](China_1.jpg){width="100%"}Shenyang, China.
-
-![Harbin, China.](China_3.jpg){width="100%"} Harbin, China.

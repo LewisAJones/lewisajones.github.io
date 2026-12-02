@@ -1,31 +1,90 @@
 ---
 pagetitle: Home
 title: Lewis A. Jones, PhD
-subtitle: Natural History Museum, London, UK
-description: Palaeobiologist | Open Scientist | Research Software Developer
+subtitle: Principal Researcher, Natural History Museum, London
+description: Palaeobiologist · Open scientist · Research software developer
 image: /images/profile.jpeg
+image-alt: "Lewis A. Jones sitting on rocks beside a mountain lake"
 about:
-    id: hero-heading
-    template: jolla
+    id: hero
+    template: trestles
+    image-width: 15rem
+    image-shape: round
     links:
-      - text: "{{< iconify fa6-brands:github >}}"
+      - icon: github
         href: "https://github.com/LewisAJones"
-      - text: "{{< iconify clarity:email-solid >}}"
-        href: "mailto:lewis.jones@ucl.ac.uk"
+        aria-label: "GitHub"
+      - icon: envelope-fill
+        href: "mailto:LewisA.Jones@outlook.com"
+        aria-label: "Email"
       - text: "{{< iconify fa6-brands:google-scholar >}}"
         href: "https://scholar.google.com/citations?user=X0AvsOkAAAAJ&hl"
-      - text: "{{< iconify akar-icons:linkedin-box-fill >}}"
+        aria-label: "Google Scholar"
+      - icon: linkedin
         href: "https://www.linkedin.com/in/lewisajones/"
-      - text: "{{< iconify akar-icons:instagram-fill >}}"
+        aria-label: "LinkedIn"
+      - icon: instagram
         href: "https://www.instagram.com/lewisajones/"
-      - text: "{{< iconify fa6-brands:bluesky >}}"
+        aria-label: "Instagram"
+      - icon: bluesky
         href: "https://bsky.app/profile/lewisajones.bsky.social"
+        aria-label: "Bluesky"
 toc: false
-editor: source
 ---
 
-::: {#hero-heading .center}
+::: {#hero}
 
-I am a Principal Researcher at the [Natural History Museum](https://www.nhm.ac.uk), London, UK. I study how marine life, especially corals and reef ecosystems, has changed over millions of years and why. My current research focuses on understanding how marine biodiversity hotspots evolved throughout the Cenozoic--the last 66 million years. I am passionate about Open Science and coding, and through [Palaeoverse](https://palaeoverse.org), I develop open-source software tools and resources for the research community with the aim of improving research accessibility and reproducibility. 
+I am a Principal Researcher at the [Natural History Museum](https://www.nhm.ac.uk), London. I study how marine life, especially corals and reef ecosystems, has changed over millions of years, and why. My current research focuses on how marine biodiversity hotspots evolved through the Cenozoic, the last 66 million years.
+
+I am passionate about open science and coding. Through [Palaeoverse](https://palaeoverse.org), I develop open-source software and resources for the palaeobiology community, with the aim of making research more accessible and reproducible.
 
 :::
+
+## Recent
+
+<ul class="recent">
+<li><span class="when">2026</span><span>Joined the <a href="https://www.nhm.ac.uk">Natural History Museum</a>, London, as a Principal Researcher.</span></li>
+<li><span class="when">2026</span><span><em>Mesophotic refugia for reef corals under past climatic changes</em> published in <a href="https://doi.org/10.1038/s41467-026-79769-y">Nature Communications</a>.</span></li>
+<li><span class="when">2026</span><span>Started a UKRI-funded <a href="projects/palaeoverse/index.qmd">Palaeoverse maintenance project</a> (2026–2028) to grow the community of contributors.</span></li>
+<li><span class="when">2024</span><span>Started the NERC-funded <a href="projects/edith/index.qmd">EDiTH</a> fellowship on the evolution of marine biodiversity hotspots.</span></li>
+</ul>
+
+## Selected work
+
+::: {.selected-work}
+
+::: {.work}
+[![](images/selected/natcomms-2022.jpg){fig-alt="Graphical abstract: climatic and tectonic drivers shaped the tropical distribution of coral reefs"}](https://doi.org/10.1038/s41467-022-30793-8)
+
+[Nature Communications · 2022]{.eyebrow}
+
+[Climatic and tectonic drivers shaped the tropical distribution of coral reefs](https://doi.org/10.1038/s41467-022-30793-8)
+:::
+
+::: {.work}
+[![](images/selected/geology-2022.jpg){fig-alt="Graphical abstract: uneven spatial sampling distorts global temperature reconstructions of the past"}](https://doi.org/10.1130/G49132.1)
+
+[Geology · 2022]{.eyebrow}
+
+[Uneven spatial sampling distorts reconstructions of Phanerozoic seawater temperature](https://doi.org/10.1130/G49132.1)
+:::
+
+::: {.work}
+[![](images/selected/mee-2023.jpg){fig-alt="Graphical abstract: global plate model choice impacts deep-time palaeobiological studies"}](https://doi.org/10.1111/2041-210X.14204)
+
+[Methods in Ecology and Evolution · 2023]{.eyebrow}
+
+[Mind the uncertainty: Global plate model choice impacts deep-time palaeobiological studies](https://doi.org/10.1111/2041-210X.14204)
+:::
+
+::: {.work}
+[![](images/selected/procb-2021.jpg){fig-alt="Graphical abstract: can latitudinal biodiversity gradients be detected in deep time?"}](https://doi.org/10.1098/rspb.2020.2762)
+
+[Proceedings of the Royal Society B · 2021]{.eyebrow}
+
+[Spatial sampling heterogeneity limits the detectability of deep time latitudinal biodiversity gradients](https://doi.org/10.1098/rspb.2020.2762)
+:::
+
+:::
+
+[All publications →](publications/index.qmd){.all-link}

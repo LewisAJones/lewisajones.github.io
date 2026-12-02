@@ -1,21 +1,62 @@
 ---
+title: Publications
 pagetitle: Publications
-editor: source
-toc: false
+description: Peer-reviewed publications, manuscripts in review, theses and other writing by Lewis A. Jones.
+toc: true
+toc-depth: 3
+toc-title: "Jump to"
 link-external-icon: false
 ---
 
 ```{r, include=FALSE}
-text <- readLines("https://raw.githubusercontent.com/LewisAJones/cv-markdown/refs/heads/main/README.md")
-start <- grep(pattern = "Peer-reviewed publications", x = text)
-end <- grep(pattern = "Meeting report: 13<sup>th</sup> International Symposium of Fossil Cnidaria and Porifera", x = text)
-text <- text[start:end]
-text <- gsub(pattern = "###", replacement = "##", x = text)
+# Publications are pulled from the CV source so there is a single list to maintain.
+cv <- readLines("https://raw.githubusercontent.com/LewisAJones/cv-markdown/refs/heads/main/README.md",
+                encoding = "UTF-8", warn = FALSE)
+
+start <- grep("^### Peer-reviewed publications", cv)
+end <- grep("^## ", cv)
+end <- end[end > start][1] - 1
+if (length(start) != 1 || is.na(end)) {
+  stop("Could not find the publications section in the CV README; check its headings.")
+}
+pubs <- cv[start:end]
+
+# Promote "###" section headings to "##"
+pubs <- sub("^### ", "## ", pubs)
+
+# Within the peer-reviewed section, add a "###" heading whenever the year changes,
+# and number items continuously so the count runs across year groups.
+out <- character()
+section <- ""
+last_year <- ""
+n <- 0
+for (line in pubs) {
+  if (grepl("^## ", line)) {
+    section <- line
+    n <- 0
+    out <- c(out, line)
+    next
+  }
+  if (grepl("^1\\. ", line)) {
+    n <- n + 1
+    if (section == "## Peer-reviewed publications") {
+      year <- regmatches(line, regexpr("\\((\\d{4})\\)", line))
+      year <- gsub("[()]", "", year)
+      if (length(year) == 1 && year != last_year) {
+        out <- c(out, "", paste0("### ", year, ""), "")
+        last_year <- year
+      }
+    }
+    line <- sub("^1\\. ", paste0(n, ". "), line)
+  }
+  out <- c(out, line)
+}
 ```
+
+::: {.publications}
 
 ```{r, echo=FALSE, results='asis'}
-cat(text, sep = "\n")
+cat(out, sep = "\n")
 ```
 
-
-
+:::
