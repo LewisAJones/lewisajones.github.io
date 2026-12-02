@@ -1,7 +1,8 @@
 ---
 pagetitle: Home
-title: Lewis A. Jones
-subtitle: Palaeobiologist, Open Scientist, Research Software Developer
+title: Lewis A. Jones, PhD
+subtitle: Natural History Museum, London, UK
+description: Palaeobiologist | Open Scientist | Research Software Developer
 image: /images/profile.jpeg
 about:
     id: hero-heading
@@ -25,6 +26,6 @@ editor: source
 
 ::: {#hero-heading .center}
 
-Hi, I'm Lewis — a Senior Research Fellow at [UCL Earth Sciences](https://www.ucl.ac.uk/mathematical-physical-sciences/earth-sciences). I study how marine life, especially corals and reef ecosystems, has changed over millions of years and why. I'm especially interested in understanding how biodiversity hotspots evolved throughout the Cenozoic (the last 66 million years) and how gaps in data can distort our picture of past and present-day biodiversity. I'm also passionate about Open Science and coding, and through [Palaeoverse](https://palaeoverse.org), I develop open-source software tools and resources for palaeontologists with the aim of improving research accessibility and reproducibility. 
+I am a Principal Researcher at the [Natural History Museum](https://www.nhm.ac.uk), London, UK. I study how marine life, especially corals and reef ecosystems, has changed over millions of years and why. My current research focuses on understanding how marine biodiversity hotspots evolved throughout the Cenozoic--the last 66 million years. I am passionate about Open Science and coding, and through [Palaeoverse](https://palaeoverse.org), I develop open-source software tools and resources for the research community with the aim of improving research accessibility and reproducibility. 
 
 :::

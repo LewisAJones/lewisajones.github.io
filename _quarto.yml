@@ -13,7 +13,7 @@ website:
     title: "Lewis A. Jones"
     logo-alt: "Dr Lewis A. Jones"
     background: transparent
-    right:    
+    right:
       - text: "About"
         href: index.qmd
       - text: "Research"
@@ -56,13 +56,13 @@ website:
         href: "https://www.instagram.com/lewisajones/"
       - text: "{{< iconify fa6-brands:bluesky >}}"
         href: "https://bsky.app/profile/lewisajones.bsky.social"
-  page-footer: 
+  page-footer:
     background: "#1A213A"
     left: |
       © Copyright 2026, Lewis A. Jones
     center: |
       [![](/images/palaeoverse.png){fig-alt="Palaeoverse" height=25px}](https://palaeoverse.org)
-    right: 
+    right:
       - text: "{{< iconify fa6-brands:github >}}"
         href: "https://github.com/LewisAJones"
       - text: "{{< iconify clarity:email-solid >}}"
@@ -87,4 +87,3 @@ format:
     link-external-newwindow: true
 
 editor: source
-
